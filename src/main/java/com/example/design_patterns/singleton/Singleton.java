@@ -1,5 +1,7 @@
 package com.example.design_patterns.singleton;
 
+// Singleton
+
 public class Singleton {
 
     private static Singleton instance;
